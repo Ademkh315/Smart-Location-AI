@@ -47,3 +47,36 @@ Adem Khemir
 Computer Science Student - Software Engineering
 
 Faculty of Sciences of Gabes, Tunisia.
+
+## Project Results
+
+### Commercial Area Clustering (K-Means)
+
+![K-Means Clustering](01_clusters.png)
+
+### Rental Price Estimation
+
+![Rental Map](02_rental_map.png)
+
+### Linear Regression
+
+![Regression Results](03_regression.png)
+
+### Nearby Facilities Analysis
+
+![Facilities Analysis](04_facilities.png)
+
+### KNN Classification
+
+![KNN Classification](05_knn_cafe.png)
+
+## Interactive Satellite Map
+
+Explore the 400 candidate locations in Tunis.
+
+[Download the interactive map](smart_location_map.html)
+
+Open the HTML file in a web browser with an internet connection.
+
+Note: Rental prices are based on simulated data.
+
